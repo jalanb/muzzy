@@ -149,6 +149,10 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
+# XCode stuff
+
+Muzzy.xcodeproj/
+
 # Environments
 .env
 .envrc
