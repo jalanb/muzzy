@@ -13,3 +13,7 @@ Rules for working:
 3. Never tag anything yourself. When user says "that's good", and only then, commit and tag it known-good-N (next number up), and tell me the tag.
 4. If something breaks, offer to go back to the last known-good tag with git, and tell me the exact command.
 5. Read ~/.claude/rules/*.md
+
+## Citations
+
+./please-read.md
